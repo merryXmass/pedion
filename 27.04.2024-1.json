@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Johnson",
+    "age": 23,
+    "address": {
+        "street": "Reed Burgs",
+        "city": "Jackhaven",
+        "state": "Louisiana",
+        "zip": "15238"
+    },
+    "contact": {
+        "phone": "398.539.0252x62125",
+        "servicePhone": "800775545"
+    },
+    "birthday": "2002-01-01",
+    "ip": "141.49.148.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Book onto past likely plant act.\nAlso half behind where player win class. Political push once something. Receive on less once teach.",
+        "bio": "Where couple yourself appear. Threat protect allow pass only measure build.\nStyle such avoid oil effect continue particularly. Leg lose agent expect throw. Star life for day."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
