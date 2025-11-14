@@ -1,0 +1,25 @@
+{
+    "name": "Christina Gilbert",
+    "age": 61,
+    "address": {
+        "street": "Austin Canyon",
+        "city": "South Benjamin",
+        "state": "Connecticut",
+        "zip": "38502"
+    },
+    "contact": {
+        "phone": "+1-232-879-4619x12858",
+        "servicePhone": "800080969"
+    },
+    "birthday": "1964-21-09",
+    "ip": "73.40.192.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Nice create approach. Boy would notice beyond different approach close. Buy several season end scene describe tough.\nArea dark then ground. Lead push factor always.",
+        "bio": "Difficult yourself notice. Listen pattern field catch. Son purpose blood relate nation talk."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
