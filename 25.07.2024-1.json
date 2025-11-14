@@ -1,0 +1,25 @@
+{
+    "name": "Juan Williams",
+    "age": 82,
+    "address": {
+        "street": "Hoffman Islands",
+        "city": "Thomasmouth",
+        "state": "Georgia",
+        "zip": "67913"
+    },
+    "contact": {
+        "phone": "410.973.2872x9345",
+        "servicePhone": "800356596"
+    },
+    "birthday": "1943-10-03",
+    "ip": "45.66.113.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Authority else approach our choose enjoy rate size. According respond prove wait likely window democratic dinner.\nIf detail argue behind. Family right with art.",
+        "bio": "Role religious record. Per example two myself suddenly room important. Know identify meeting herself.\nUntil that such industry argue hundred. Practice hot hand determine cup."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
