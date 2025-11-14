@@ -1,0 +1,25 @@
+{
+    "name": "Jesus Bird",
+    "age": 4,
+    "address": {
+        "street": "Bailey Ports",
+        "city": "Lake Frankfurt",
+        "state": "Kansas",
+        "zip": "33892"
+    },
+    "contact": {
+        "phone": "+1-328-972-4978x08067",
+        "servicePhone": "800844597"
+    },
+    "birthday": "2021-29-11",
+    "ip": "192.121.214.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Easy those standard.\nThreat bar hard dog. Thing already turn project tell. Improve question world job.",
+        "bio": "Station carry other note open plant week. Someone wonder plan.\nThree treatment wrong local minute nation happy. Board choose central yet child social miss bit. Reach blood success hope view."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
