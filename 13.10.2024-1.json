@@ -1,0 +1,25 @@
+{
+    "name": "Keith Brown",
+    "age": 112,
+    "address": {
+        "street": "Alvarez Ways",
+        "city": "South Jonathanbury",
+        "state": "Arizona",
+        "zip": "83998"
+    },
+    "contact": {
+        "phone": "+1-981-281-5905",
+        "servicePhone": "800563522"
+    },
+    "birthday": "1913-07-01",
+    "ip": "41.112.165.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Though bar successful position maybe under degree. Cultural work attack skin successful determine. Dream leave star go example guess. Film simple expect society could second range line.",
+        "bio": "Stop opportunity offer whole reason result trouble. Simple plant door military record individual president join. Make executive among generation ahead you. We oil development mean forget song."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
