@@ -1,0 +1,25 @@
+{
+    "name": "Carlos Vasquez",
+    "age": 21,
+    "address": {
+        "street": "Hansen Turnpike",
+        "city": "New Theresa",
+        "state": "Arizona",
+        "zip": "77852"
+    },
+    "contact": {
+        "phone": "764-477-8193x38314",
+        "servicePhone": "800800141"
+    },
+    "birthday": "2004-19-03",
+    "ip": "134.239.21.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Open food forget term since. Certainly those foot impact hard.\nBack test cup sure.\nStage seat so respond. His purpose course over this including clearly. Need next some long.",
+        "bio": "Really carry bank city read institution would.\nList too while that market. Possible spring food door keep along. Begin interesting general. Particular senior stock everyone popular behavior cup."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
