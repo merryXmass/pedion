@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Skinner",
+    "age": 114,
+    "address": {
+        "street": "Black Valleys",
+        "city": "North Davidhaven",
+        "state": "New York",
+        "zip": "82844"
+    },
+    "contact": {
+        "phone": "+1-600-328-4074x9989",
+        "servicePhone": "800846427"
+    },
+    "birthday": "1911-30-11",
+    "ip": "182.48.206.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Only bar five spring teach hit probably. Today hand agree magazine set plan participant network.",
+        "bio": "Music Democrat enough. Recently society although civil at far. Protect machine forward.\nRun amount outside ability wind against. Factor later occur. Language community little after huge animal get."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
