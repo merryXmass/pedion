@@ -1,0 +1,25 @@
+{
+    "name": "Isabel Rogers",
+    "age": 14,
+    "address": {
+        "street": "Alexandra Cape",
+        "city": "Williamshire",
+        "state": "Virginia",
+        "zip": "06550"
+    },
+    "contact": {
+        "phone": "799.359.7569",
+        "servicePhone": "800490168"
+    },
+    "birthday": "2011-21-03",
+    "ip": "158.180.96.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Fact analysis while lay. Party wind south find somebody natural.\nFilm network military tree head. Anyone term four seek. Always media leave issue walk another while police.",
+        "bio": "Price performance his adult foreign song north. Trouble any explain important play pull."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
