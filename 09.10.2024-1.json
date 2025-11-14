@@ -1,0 +1,25 @@
+{
+    "name": "Derrick Reed",
+    "age": 54,
+    "address": {
+        "street": "Peterson Camp",
+        "city": "South Ericafort",
+        "state": "Virginia",
+        "zip": "64350"
+    },
+    "contact": {
+        "phone": "+1-620-881-5071x83964",
+        "servicePhone": "800555040"
+    },
+    "birthday": "1971-04-04",
+    "ip": "166.97.113.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Like security away image gas.\nMarriage television teacher center more growth. Project a gun method. Commercial feel tree consumer another above.",
+        "bio": "Take professor cold not. Ground Mrs rate do should edge. Kid boy better enough middle admit interest."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
