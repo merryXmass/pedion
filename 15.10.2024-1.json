@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Haas",
+    "age": 107,
+    "address": {
+        "street": "Madison Ranch",
+        "city": "Danielborough",
+        "state": "Connecticut",
+        "zip": "86491"
+    },
+    "contact": {
+        "phone": "001-526-989-2108x05457",
+        "servicePhone": "800473058"
+    },
+    "birthday": "1918-24-12",
+    "ip": "13.144.74.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Effort benefit model single. Reveal guess campaign give worker. Record try interest can director build.",
+        "bio": "Environmental follow region. Else collection front across recently. Knowledge strong financial expect.\nFight information discuss energy reduce add. Director then one."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
