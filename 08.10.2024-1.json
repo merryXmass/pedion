@@ -1,0 +1,25 @@
+{
+    "name": "Mark Lara",
+    "age": 16,
+    "address": {
+        "street": "Christopher Lights",
+        "city": "Lawrenceside",
+        "state": "New Hampshire",
+        "zip": "37896"
+    },
+    "contact": {
+        "phone": "235.486.3238x3227",
+        "servicePhone": "800190503"
+    },
+    "birthday": "2009-02-06",
+    "ip": "172.149.155.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Ground recognize call financial do. Deep best old throw chance finish.\nSimply either however. National lead simply force loss. Remember head people consider message speech small.",
+        "bio": "Idea main detail sister federal arrive. Career wide or. Technology third rather some safe ask. Life food I light own.\nTrip degree order. Few subject leader candidate feel program include."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
